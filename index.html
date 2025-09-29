@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>[Your Name] — Portfolio</title>
+  <meta name="description" content="Portfolio of [Your Name] — Software Engineering student. Projects: Web Dev, C++, AI learning." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    /* Simple modern CSS — replace colors to taste */
+    :root{
+      --bg:#0f1724; /* dark navy */
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#60a5fa;
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      --maxw:1000px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#061024);color:#e6eef8}
+    .page{max-width:var(--maxw);margin:28px auto;padding:28px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7dd3fc);display:flex;align-items:center;justify-content:center;color:#042029;font-weight:700;font-size:20px}
+    nav{display:flex;gap:12px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:10px}
+    nav a:hover{color:var(--accent);background:var(--glass)}
+    .cta{background:var(--accent);color:#042029;padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:18px;border-radius:var(--radius)}
+    .intro h1{margin:0;font-size:28px}
+    .intro p{margin:8px 0;color:var(--muted);line-height:1.6}
+    .row{display:grid;grid-template-columns:1fr 340px;gap:18px;margin-top:18px}
+
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .skills ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+    .skills li{background:var(--glass);padding:6px 10px;border-radius:8px;color:var(--muted)}
+
+    .projects .project{margin-bottom:12px;padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent)}
+    .project h4{margin:0 0 6px 0}
+    .project p{margin:0;color:var(--muted);font-size:14px}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .row{grid-template-columns:1fr}
+      nav{display:none}
+    }
+
+    /* small utility */
+    .muted{color:var(--muted)}
+    .grid{display:grid}
+    .contact-form input,.contact-form textarea{width:100%;padding:10px;margin-top:6px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    .contact-form button{margin-top:8px;padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:#042029;font-weight:600}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand">
+        <div class="logo">YN</div>
+        <div>
+          <div style="font-weight:700">[Your Name]</div>
+          <div class="muted" style="font-size:13px">Software Engineering Student</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="cta" href="#contact">Hire / Contact</a>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="intro">
+          <h1>Salam! I'm <strong>[Your Name]</strong></h1>
+          <p>
+            I am a Software Engineering student currently learning web development, C++, cybersecurity, and artificial intelligence. This small portfolio website is a university project deployed on GitHub Pages.
+          </p>
+          <p class="muted">Currently learning: C++, HTML/CSS/JS, Machine Learning basics. Looking for internships and freelance tasks.</p>
+        </div>
+      </section>
+
+      <div class="row">
+        <div>
+          <section id="about" class="card" style="margin-top:16px">
+            <h3>About Me</h3>
+            <p class="muted">My name is <strong>[Your Name]</strong>. I study at <strong>[University Name]</strong>. I like building small projects that help me learn new technologies. I enjoy collaborating and solving problems.</p>
+            <p><strong>Interests:</strong> Web Development · Artificial Intelligence · Cybersecurity</p>
+          </section>
+
+          <section id="skills" class="card skills" style="margin-top:12px">
+            <h3>Skills</h3>
+            <ul>
+              <li>C++ (basics & OOP)</li>
+              <li>HTML & CSS</li>
+              <li>JavaScript (DOM, fetch)</li>
+              <li>Git & GitHub</li>
+              <li>Basic SQL</li>
+            </ul>
+          </section>
+
+          <section id="projects" class="card projects" style="margin-top:12px">
+            <h3>Projects</h3>
+
+            <div class="project">
+              <h4>Education Website (HTML/CSS/JS)</h4>
+              <p class="muted">A responsive informational website made using HTML, CSS and simple JavaScript. Good for learning layout and responsive design.</p>
+            </div>
+
+            <div class="project">
+              <h4>Simple Calculator (C++)</h4>
+              <p class="muted">Console based calculator that performs addition, subtraction, multiplication and division.</p>
+            </div>
+
+            <div class="project">
+              <h4>Portfolio Website (This Project)</h4>
+              <p class="muted">Hosted on GitHub Pages — contains About, Skills, Projects and Contact sections.</p>
+            </div>
+
+          </section>
+        </div>
+
+        <aside class="card">
+          <h3>Contact</h3>
+          <p class="muted">Email me for internship or freelance work.</p>
+          <p><strong>Email:</strong> <span id="email">your-email@example.com</span></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/your-username" target="_blank" style="color:var(--accent)">github.com/your-username</a></p>
+
+          <div style="margin-top:12px">
+            <h4>Quick Links</h4>
+            <ul style="list-style:none;padding:0;margin:0">
+              <li class="muted">Resume: replace with your file</li>
+              <li class="muted">LinkedIn: add link</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      <section id="contact" class="card" style="margin-top:16px">
+        <h3>Send a message</h3>
+        <form class="contact-form" onsubmit="sendMessage(event)">
+          <label>Name</label>
+          <input type="text" name="name" required placeholder="Your name">
+          <label>Email</label>
+          <input type="email" name="email" required placeholder="you@example.com">
+          <label>Message</label>
+          <textarea name="message" rows="4" required placeholder="Write a short message..."></textarea>
+          <button type="submit">Send (opens email)</button>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>Made by [Your Name] — Student Portfolio • Hosted on GitHub Pages</div>
+    </footer>
+
+  </div>
+
+  <script>
+    function sendMessage(e){
+      e.preventDefault();
+      const form = e.target;
+      const name = encodeURIComponent(form.name.value.trim());
+      const email = encodeURIComponent(form.email.value.trim());
+      const message = encodeURIComponent(form.message.value.trim());
+      const subject = encodeURIComponent('Portfolio contact from ' + form.name.value);
+      const body = encodeURIComponent('Name: ' + form.name.value + '\nEmail: ' + form.email.value + '\n\n' + form.message.value);
+      // opens user's email client
+      window.location.href = `mailto:your-email@example.com?subject=${subject}&body=${body}`;
+    }
+
+    // small helper: replace logo initials & email if user updates variables at top
+    (function personalize(){
+      const initials = '[Your Name]'.split(' ').map(x=>x?.[0]).join('').slice(0,2).toUpperCase();
+      document.querySelector('.logo').textContent = initials || 'YN';
+      // replace placeholder email in contact box
+      document.getElementById('email').textContent = 'your-email@example.com';
+    })();
+  </script>
+</body>
+</html>
